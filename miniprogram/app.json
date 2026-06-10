@@ -1,0 +1,38 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/edit/edit",
+    "pages/detail/detail",
+    "pages/ingredients/ingredients",
+    "pages/sync/sync"
+  ],
+  "lazyCodeLoading": "requiredComponents",
+  "window": {
+    "navigationBarTitleText": "我的菜谱",
+    "navigationBarBackgroundColor": "#f7f1e8",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fbf7f0"
+  },
+  "tabBar": {
+    "color": "#7a6b5c",
+    "selectedColor": "#d3542f",
+    "backgroundColor": "#fffaf3",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "菜谱"
+      },
+      {
+        "pagePath": "pages/ingredients/ingredients",
+        "text": "配料"
+      },
+      {
+        "pagePath": "pages/sync/sync",
+        "text": "同步"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

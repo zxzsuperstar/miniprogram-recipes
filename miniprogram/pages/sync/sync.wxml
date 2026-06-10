@@ -1,0 +1,51 @@
+<view class="page sync-page">
+  <view class="server-panel">
+    <view class="panel-title">电脑服务器</view>
+    <view class="panel-copy">手机和电脑需要在同一个 Wi-Fi 下。</view>
+    <input class="server-input" placeholder="http://电脑IP:8787" value="{{serverUrl}}" bindinput="onServerUrlInput" />
+    <view class="server-actions">
+      <button class="ghost-button action-button" bindtap="saveServerUrl">保存地址</button>
+      <button class="primary-button action-button" bindtap="refresh">检查同步</button>
+    </view>
+  </view>
+
+  <view class="status-grid">
+    <view class="status-card">
+      <view class="status-count">{{counts.pending}}</view>
+      <view class="status-label">未上传</view>
+    </view>
+    <view class="status-card">
+      <view class="status-count">{{counts.localNewer}}</view>
+      <view class="status-label">本地较新</view>
+    </view>
+    <view class="status-card">
+      <view class="status-count">{{counts.remoteNewer}}</view>
+      <view class="status-label">可下载</view>
+    </view>
+    <view class="status-card">
+      <view class="status-count">{{counts.synced}}</view>
+      <view class="status-label">已同步</view>
+    </view>
+  </view>
+
+  <view class="error" wx:if="{{error}}">{{error}}</view>
+
+  <view class="empty" wx:if="{{items.length === 0 && !loading}}">
+    <view class="empty-title">暂无同步信息</view>
+    <view class="empty-copy">先保存服务器地址，再检查同步状态。</view>
+  </view>
+
+  <view class="sync-list">
+    <view class="sync-card" wx:for="{{items}}" wx:key="id">
+      <view class="sync-main">
+        <view class="sync-name">{{item.name}}</view>
+        <view class="sync-meta">{{item.statusText}} · {{item.updatedAtText}}</view>
+      </view>
+      <view class="sync-actions">
+        <button wx:if="{{item.canUpload}}" class="small-button upload" data-id="{{item.id}}" bindtap="uploadOne">上传</button>
+        <button wx:if="{{item.canDownload}}" class="small-button download" data-id="{{item.id}}" bindtap="downloadOne">下载</button>
+        <button wx:if="{{!item.canUpload && !item.canDownload}}" class="small-button disabled">已同步</button>
+      </view>
+    </view>
+  </view>
+</view>

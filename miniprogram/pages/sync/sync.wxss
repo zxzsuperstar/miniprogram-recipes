@@ -1,0 +1,154 @@
+.server-panel {
+  padding: 28rpx;
+  border-radius: 24rpx;
+  background: #263238;
+  color: #fff;
+}
+
+.panel-title {
+  font-size: 38rpx;
+  font-weight: 800;
+}
+
+.panel-copy {
+  margin-top: 8rpx;
+  color: #f3d2ad;
+  font-size: 25rpx;
+}
+
+.server-input {
+  height: 78rpx;
+  margin-top: 22rpx;
+  padding: 0 20rpx;
+  border-radius: 14rpx;
+  background: #fffaf3;
+  color: #2f2a25;
+  font-size: 26rpx;
+}
+
+.server-actions {
+  display: flex;
+  gap: 14rpx;
+  margin-top: 18rpx;
+}
+
+.action-button {
+  flex: 1;
+  height: 72rpx;
+  font-size: 26rpx;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12rpx;
+  margin: 24rpx 0;
+}
+
+.status-card {
+  padding: 18rpx 8rpx;
+  border: 1rpx solid #ecdcca;
+  border-radius: 16rpx;
+  background: #fffaf3;
+  text-align: center;
+}
+
+.status-count {
+  color: #d3542f;
+  font-size: 34rpx;
+  font-weight: 800;
+}
+
+.status-label {
+  margin-top: 6rpx;
+  color: #7a6b5c;
+  font-size: 22rpx;
+}
+
+.error {
+  margin-bottom: 18rpx;
+  padding: 18rpx;
+  border-radius: 14rpx;
+  background: #fff0ea;
+  color: #a1442a;
+  font-size: 25rpx;
+  line-height: 1.5;
+}
+
+.empty {
+  margin-top: 90rpx;
+  text-align: center;
+}
+
+.empty-title {
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.empty-copy {
+  margin-top: 16rpx;
+  color: #8a7c6d;
+  font-size: 27rpx;
+}
+
+.sync-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.sync-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18rpx;
+  padding: 22rpx;
+  border: 1rpx solid #ecdcca;
+  border-radius: 18rpx;
+  background: #fffaf3;
+}
+
+.sync-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.sync-name {
+  overflow: hidden;
+  font-size: 30rpx;
+  font-weight: 750;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sync-meta {
+  margin-top: 8rpx;
+  color: #8a7c6d;
+  font-size: 24rpx;
+}
+
+.sync-actions {
+  display: flex;
+  gap: 10rpx;
+}
+
+.small-button {
+  width: 104rpx;
+  height: 58rpx;
+  border-radius: 999rpx;
+  color: #fff;
+  font-size: 24rpx;
+}
+
+.small-button.upload {
+  background: #d3542f;
+}
+
+.small-button.download {
+  background: #2f2a25;
+}
+
+.small-button.disabled {
+  background: #d9cbbb;
+  color: #6f5f51;
+}

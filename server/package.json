@@ -1,0 +1,9 @@
+{
+  "name": "recipe-notebook-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local LAN recipe server for the WeChat Mini Program.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

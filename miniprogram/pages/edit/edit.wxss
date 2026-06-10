@@ -1,0 +1,144 @@
+.photo-picker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  height: 340rpx;
+  margin-bottom: 28rpx;
+  border: 2rpx dashed #e2c8ad;
+  border-radius: 24rpx;
+  background: #fff4e5;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+}
+
+.photo-empty {
+  color: #9b7b61;
+  font-size: 30rpx;
+}
+
+.picker-value {
+  height: 84rpx;
+  padding: 0 22rpx;
+  border: 1rpx solid #ecdcca;
+  border-radius: 16rpx;
+  background: #fffaf3;
+  color: #2f2a25;
+  font-size: 28rpx;
+  line-height: 84rpx;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.mini-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 120rpx;
+  height: 60rpx;
+  padding: 0;
+  border-radius: 999rpx;
+  background: #2f2a25;
+  color: #fff;
+  font-size: 24rpx;
+  line-height: 1;
+}
+
+.append-button {
+  width: 100%;
+  height: 72rpx;
+  margin: 0 0 18rpx;
+  border: 0;
+  border-radius: 16rpx;
+  background: #5a4638;
+  color: #fff;
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.inline-row {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin-bottom: 14rpx;
+}
+
+.inline-input {
+  height: 76rpx;
+  padding: 0 18rpx;
+  border: 1rpx solid #ecdcca;
+  border-radius: 14rpx;
+  background: #fffaf3;
+  font-size: 26rpx;
+}
+
+.inline-input.name {
+  flex: 1.1;
+}
+
+.inline-input.amount {
+  flex: 1;
+}
+
+.remove-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 62rpx;
+  width: 62rpx;
+  height: 62rpx;
+  padding: 0;
+  border-radius: 50%;
+  background: #f2ddd1;
+  color: #a1442a;
+  font-size: 34rpx;
+  line-height: 1;
+}
+
+.step-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12rpx;
+  margin-bottom: 16rpx;
+}
+
+.step-index {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48rpx;
+  height: 48rpx;
+  margin-top: 14rpx;
+  border-radius: 50%;
+  background: #d3542f;
+  color: #fff;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.step-textarea {
+  flex: 1;
+  min-height: 96rpx;
+  padding: 18rpx;
+  border: 1rpx solid #ecdcca;
+  border-radius: 14rpx;
+  background: #fffaf3;
+  font-size: 26rpx;
+  line-height: 1.5;
+}
+
+.notes-field {
+  margin-top: 24rpx;
+}
+
+.save-button {
+  margin-top: 34rpx;
+  margin-bottom: 40rpx;
+}

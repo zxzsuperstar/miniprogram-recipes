@@ -1,0 +1,59 @@
+<view class="page index-page">
+  <view class="hero">
+    <view>
+      <text class="eyebrow">Recipe notebook</text>
+      <view class="hero-title">今天想做点什么？</view>
+      <view class="hero-subtitle">记录菜、配料、步骤和下次改进。</view>
+    </view>
+    <button class="add-button" bindtap="goCreate">+</button>
+  </view>
+
+  <view class="search-row">
+    <input class="search-input" placeholder="搜索菜名、配料或标签" value="{{keyword}}" bindinput="onSearchInput" />
+  </view>
+
+  <scroll-view class="category-scroll" scroll-x>
+    <view class="category-row">
+      <view
+        class="category-chip {{selectedCategory === item ? 'active' : ''}}"
+        wx:for="{{categories}}"
+        wx:key="*this"
+        data-category="{{item}}"
+        bindtap="selectCategory"
+      >
+        {{item}}
+      </view>
+    </view>
+  </scroll-view>
+
+  <view class="quick-panel" wx:if="{{randomRecipe}}">
+    <view>
+      <view class="quick-title">今日灵感</view>
+      <view class="quick-name">{{randomRecipe.name}}</view>
+    </view>
+    <button class="quick-button" bindtap="openRandom">看看</button>
+  </view>
+
+  <view class="empty" wx:if="{{filteredRecipes.length === 0}}">
+    <view class="empty-title">还没有符合条件的菜谱</view>
+    <view class="empty-copy">先记一道最近做过的菜，配料和步骤以后就能随时翻。</view>
+    <button class="primary-button" bindtap="goCreate">新增菜谱</button>
+  </view>
+
+  <view class="recipe-list" wx:else>
+    <view class="recipe-card" wx:for="{{filteredRecipes}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+      <image wx:if="{{item.image}}" class="recipe-image" src="{{item.image}}" mode="aspectFill" />
+      <view wx:else class="recipe-image placeholder">菜</view>
+      <view class="recipe-content">
+        <view class="recipe-topline">
+          <view class="recipe-name">{{item.name}}</view>
+          <view class="rating">★ {{item.rating}}</view>
+        </view>
+        <view class="recipe-meta">{{item.category}} · {{item.ingredients.length}} 种配料</view>
+        <view class="tag-row">
+          <text class="tag" wx:for="{{item.tags}}" wx:key="*this">{{item}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

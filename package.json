@@ -1,0 +1,12 @@
+{
+  "name": "recipe-notebook-miniprogram",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A WeChat Mini Program for recording home-cooked recipes.",
+  "scripts": {
+    "server": "node server/server.js"
+  },
+  "devDependencies": {
+    "@types/wechat-miniprogram": "^3.4.8"
+  }
+}

@@ -1,0 +1,22 @@
+<view class="page ingredients-page">
+  <view class="header">
+    <view class="header-title">配料索引</view>
+    <view class="header-copy">看看某个配料都做过哪些菜。</view>
+  </view>
+
+  <input class="search-input" placeholder="搜索配料，比如 鸡蛋" value="{{keyword}}" bindinput="onSearchInput" />
+
+  <view class="empty" wx:if="{{items.length === 0}}">
+    <view class="empty-title">还没有配料记录</view>
+    <view class="empty-copy">新增几道菜以后，这里会自动汇总配料。</view>
+  </view>
+
+  <view class="ingredient-card" wx:for="{{items}}" wx:key="name">
+    <view class="ingredient-name">{{item.name}}</view>
+    <view class="recipe-links">
+      <view class="recipe-link" wx:for="{{item.recipes}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+        {{item.name}}
+      </view>
+    </view>
+  </view>
+</view>

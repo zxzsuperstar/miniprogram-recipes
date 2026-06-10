@@ -1,0 +1,71 @@
+.header {
+  padding: 32rpx;
+  border-radius: 24rpx;
+  background: #263238;
+  color: #fff;
+}
+
+.header-title {
+  font-size: 42rpx;
+  font-weight: 800;
+}
+
+.header-copy {
+  margin-top: 10rpx;
+  color: #f3d2ad;
+  font-size: 26rpx;
+}
+
+.search-input {
+  height: 84rpx;
+  margin: 28rpx 0;
+  padding: 0 26rpx;
+  border: 1rpx solid #ecdcca;
+  border-radius: 18rpx;
+  background: #fffaf3;
+  font-size: 28rpx;
+}
+
+.empty {
+  margin-top: 100rpx;
+  text-align: center;
+}
+
+.empty-title {
+  font-size: 34rpx;
+  font-weight: 700;
+}
+
+.empty-copy {
+  margin-top: 16rpx;
+  color: #8a7c6d;
+  font-size: 27rpx;
+}
+
+.ingredient-card {
+  margin-bottom: 18rpx;
+  padding: 24rpx;
+  border: 1rpx solid #ecdcca;
+  border-radius: 18rpx;
+  background: #fffaf3;
+}
+
+.ingredient-name {
+  font-size: 32rpx;
+  font-weight: 750;
+}
+
+.recipe-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-top: 18rpx;
+}
+
+.recipe-link {
+  padding: 10rpx 18rpx;
+  border-radius: 999rpx;
+  background: #f1e5d8;
+  color: #5e4b3d;
+  font-size: 25rpx;
+}

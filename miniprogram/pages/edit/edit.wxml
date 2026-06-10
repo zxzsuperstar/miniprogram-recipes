@@ -1,0 +1,55 @@
+<view class="page edit-page">
+  <view class="photo-picker" bindtap="chooseImage">
+    <image wx:if="{{image}}" class="photo" src="{{image}}" mode="aspectFill" />
+    <view wx:else class="photo-empty">添加成品照片</view>
+  </view>
+
+  <view class="field">
+    <text class="field-label">菜名</text>
+    <input class="input" placeholder="比如 番茄炒蛋" value="{{name}}" bindinput="onNameInput" />
+  </view>
+
+  <view class="field">
+    <text class="field-label">分类</text>
+    <picker mode="selector" range="{{categories}}" value="{{categoryIndex}}" bindchange="onCategoryChange">
+      <view class="picker-value">{{categories[categoryIndex]}}</view>
+    </picker>
+  </view>
+
+  <view class="field">
+    <text class="field-label">标签</text>
+    <input class="input" placeholder="用逗号分隔，比如 快手,下饭" value="{{tagText}}" bindinput="onTagInput" />
+  </view>
+
+  <view class="field">
+    <text class="field-label">评分</text>
+    <slider min="1" max="5" step="1" value="{{rating}}" show-value activeColor="#d3542f" bindchange="onRatingChange" />
+  </view>
+
+  <view class="section-head">
+    <text class="section-title">配料</text>
+  </view>
+  <button class="mini-button append-button" bindtap="addIngredient">+ 添加配料</button>
+  <view class="inline-row" wx:for="{{ingredients}}" wx:key="index">
+    <input class="inline-input name" placeholder="配料" value="{{item.name}}" data-index="{{index}}" data-field="name" bindinput="onIngredientInput" />
+    <input class="inline-input amount" placeholder="用量" value="{{item.amount}}" data-index="{{index}}" data-field="amount" bindinput="onIngredientInput" />
+    <button class="remove-button" data-index="{{index}}" bindtap="removeIngredient">×</button>
+  </view>
+
+  <view class="section-head">
+    <text class="section-title">步骤</text>
+  </view>
+  <button class="mini-button append-button" bindtap="addStep">+ 添加步骤</button>
+  <view class="step-row" wx:for="{{steps}}" wx:key="index">
+    <text class="step-index">{{index + 1}}</text>
+    <textarea class="step-textarea" auto-height placeholder="写一步做法" value="{{item}}" data-index="{{index}}" bindinput="onStepInput" />
+    <button class="remove-button" data-index="{{index}}" bindtap="removeStep">×</button>
+  </view>
+
+  <view class="field notes-field">
+    <text class="field-label">下次改进/备注</text>
+    <textarea class="textarea" placeholder="比如 盐少一点，先大火收汁" value="{{notes}}" bindinput="onNotesInput" />
+  </view>
+
+  <button class="primary-button save-button" bindtap="save">保存菜谱</button>
+</view>
